@@ -1,0 +1,2441 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20262.26.0819.2015                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='2e13b44492d8869f81f4bbefcc0da0bf0f1213b6897bb368e6a25ec985ce1eda' _.fcp.WorkbookFingerprinting.true...creator-author-id='2e13b44492d8869f81f4bbefcc0da0bf0f1213b6897bb368e6a25ec985ce1eda' _.fcp.WorkbookFingerprinting.true...creator-license-type='free' _.fcp.WorkbookFingerprinting.true...creator-machine-id='756faf78ac4c6280a638851226047512a536376fc5b48d5a06e60c8f779ddde0' _.fcp.WorkbookFingerprinting.true...license-type='free' _.fcp.WorkbookFingerprinting.true...machine-id='756faf78ac4c6280a638851226047512a536376fc5b48d5a06e60c8f779ddde0' original-version='18.1' source-build='2026.2.2 (20262.26.0819.2015)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+    <ZoneBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Loans_Clean A1:BE10000 (loans_tableau_master)' inline='true' name='federated.0rhf0zi1hwv6vz14qe8am0p0dms6' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='loans_tableau_master' name='excel-direct.1ayg0l31wivh4013c7qic0n0t3fa'>
+            <connection class='excel-direct' cleaning='yes' compat='no' dataRefreshTime='' filename='C:/Users/Anjal TM/Downloads/loans_tableau_master.xlsx' interpretationMode='1' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.1ayg0l31wivh4013c7qic0n0t3fa' name='Loans_Clean A1:BE10000' table='[Loans_Clean$_A0000000001:BE0000010000]' type='table'>
+          <columns gridOrigin='A1:BE10000:no:A1:BE2147483647:1' lost='0' outcome='1' processed='380170'>
+            <column datatype='integer' name='id' ordinal='0' />
+            <column datatype='date' name='issue_d' ordinal='1' />
+            <column datatype='date' name='vintage_month' ordinal='2' />
+            <column datatype='integer' name='vintage_year' ordinal='3' />
+            <column datatype='integer' name='loan_amnt' ordinal='4' />
+            <column datatype='integer' name='term_months' ordinal='5' />
+            <column datatype='string' name='term_label' ordinal='6' />
+            <column datatype='real' name='int_rate' ordinal='7' />
+            <column datatype='real' name='installment' ordinal='8' />
+            <column datatype='string' name='grade' ordinal='9' />
+            <column datatype='string' name='sub_grade' ordinal='10' />
+            <column datatype='integer' name='model_score' ordinal='11' />
+            <column datatype='string' name='model_risk_grade' ordinal='12' />
+            <column datatype='string' name='purpose' ordinal='13' />
+            <column datatype='string' name='purpose_group' ordinal='14' />
+            <column datatype='string' name='emp_title' ordinal='15' />
+            <column datatype='string' name='emp_length' ordinal='16' />
+            <column datatype='integer' name='emp_length_years' ordinal='17' />
+            <column datatype='string' name='home_ownership' ordinal='18' />
+            <column datatype='string' name='verification_status' ordinal='19' />
+            <column datatype='string' name='addr_state' ordinal='20' />
+            <column datatype='integer' name='annual_inc' ordinal='21' />
+            <column datatype='integer' name='annual_inc_clean' ordinal='22' />
+            <column datatype='string' name='income_band' ordinal='23' />
+            <column datatype='real' name='monthly_income' ordinal='24' />
+            <column datatype='real' name='monthly_income_clean' ordinal='25' />
+            <column datatype='real' name='dti' ordinal='26' />
+            <column datatype='real' name='dti_clean' ordinal='27' />
+            <column datatype='string' name='dti_band' ordinal='28' />
+            <column datatype='integer' name='bureau_score' ordinal='29' />
+            <column datatype='integer' name='fico_range_low' ordinal='30' />
+            <column datatype='integer' name='fico_range_high' ordinal='31' />
+            <column datatype='real' name='fico_mid' ordinal='32' />
+            <column datatype='string' name='bureau_band' ordinal='33' />
+            <column datatype='integer' name='delinq_2yrs' ordinal='34' />
+            <column datatype='integer' name='inq_last_6mths' ordinal='35' />
+            <column datatype='integer' name='open_acc' ordinal='36' />
+            <column datatype='integer' name='total_acc' ordinal='37' />
+            <column datatype='integer' name='revol_bal' ordinal='38' />
+            <column datatype='real' name='revol_util' ordinal='39' />
+            <column datatype='real' name='revol_util_clean' ordinal='40' />
+            <column datatype='string' name='revol_band' ordinal='41' />
+            <column datatype='string' name='loan_size_band' ordinal='42' />
+            <column datatype='string' name='loan_status' ordinal='43' />
+            <column datatype='integer' name='defaulted' ordinal='44' />
+            <column datatype='integer' name='out_prncp' ordinal='45' />
+            <column datatype='real' name='total_pymnt' ordinal='46' />
+            <column datatype='date' name='last_pymnt_d' ordinal='47' />
+            <column datatype='real' name='last_pymnt_amnt' ordinal='48' />
+            <column datatype='integer' name='payment_made_flag' ordinal='49' />
+            <column datatype='real' name='net_return' ordinal='50' />
+            <column datatype='real' name='roi_pct' ordinal='51' />
+            <column datatype='real' name='principal_loss' ordinal='52' />
+            <column datatype='integer' name='default_principal' ordinal='53' />
+            <column datatype='integer' name='dq_flag_count' ordinal='54' />
+            <column datatype='string' name='dq_flags' ordinal='55' />
+            <column datatype='string' name='dq_severity' ordinal='56' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>1</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:BE10000:no:A1:BE2147483647:1&quot;</attribute>
+              <attribute datatype='integer' name='lost'>0</attribute>
+              <attribute datatype='integer' name='outcome'>1</attribute>
+              <attribute datatype='integer' name='processed'>380170</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[id]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>id</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>issue_d</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[issue_d]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>issue_d</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;DATE&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>vintage_month</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[vintage_month]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>vintage_month</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;DATE&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>vintage_year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[vintage_year]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>vintage_year</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>loan_amnt</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[loan_amnt]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>loan_amnt</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>term_months</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[term_months]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>term_months</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>term_label</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[term_label]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>term_label</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>int_rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[int_rate]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>int_rate</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>installment</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[installment]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>installment</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>grade</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[grade]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>grade</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>sub_grade</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[sub_grade]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>sub_grade</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>model_score</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[model_score]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>model_score</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>model_risk_grade</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[model_risk_grade]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>model_risk_grade</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>purpose</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[purpose]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>purpose</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>purpose_group</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[purpose_group]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>purpose_group</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>emp_title</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[emp_title]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>emp_title</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>emp_length</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[emp_length]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>emp_length</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>emp_length_years</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[emp_length_years]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>emp_length_years</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>home_ownership</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[home_ownership]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>home_ownership</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>verification_status</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[verification_status]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>verification_status</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>addr_state</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[addr_state]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>addr_state</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>annual_inc</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[annual_inc]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>annual_inc</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>annual_inc_clean</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[annual_inc_clean]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>annual_inc_clean</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>income_band</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[income_band]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>income_band</remote-alias>
+            <ordinal>23</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>monthly_income</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[monthly_income]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>monthly_income</remote-alias>
+            <ordinal>24</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>monthly_income_clean</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[monthly_income_clean]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>monthly_income_clean</remote-alias>
+            <ordinal>25</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>dti</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[dti]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>dti</remote-alias>
+            <ordinal>26</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>dti_clean</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[dti_clean]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>dti_clean</remote-alias>
+            <ordinal>27</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>dti_band</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[dti_band]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>dti_band</remote-alias>
+            <ordinal>28</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>bureau_score</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[bureau_score]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>bureau_score</remote-alias>
+            <ordinal>29</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>fico_range_low</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[fico_range_low]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>fico_range_low</remote-alias>
+            <ordinal>30</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>fico_range_high</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[fico_range_high]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>fico_range_high</remote-alias>
+            <ordinal>31</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>fico_mid</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[fico_mid]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>fico_mid</remote-alias>
+            <ordinal>32</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>bureau_band</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[bureau_band]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>bureau_band</remote-alias>
+            <ordinal>33</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>delinq_2yrs</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[delinq_2yrs]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>delinq_2yrs</remote-alias>
+            <ordinal>34</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>inq_last_6mths</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[inq_last_6mths]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>inq_last_6mths</remote-alias>
+            <ordinal>35</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>open_acc</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[open_acc]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>open_acc</remote-alias>
+            <ordinal>36</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_acc</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[total_acc]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>total_acc</remote-alias>
+            <ordinal>37</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>revol_bal</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[revol_bal]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>revol_bal</remote-alias>
+            <ordinal>38</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>revol_util</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[revol_util]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>revol_util</remote-alias>
+            <ordinal>39</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>revol_util_clean</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[revol_util_clean]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>revol_util_clean</remote-alias>
+            <ordinal>40</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>revol_band</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[revol_band]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>revol_band</remote-alias>
+            <ordinal>41</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>loan_size_band</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[loan_size_band]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>loan_size_band</remote-alias>
+            <ordinal>42</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>loan_status</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[loan_status]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>loan_status</remote-alias>
+            <ordinal>43</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>defaulted</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[defaulted]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>defaulted</remote-alias>
+            <ordinal>44</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>out_prncp</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[out_prncp]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>out_prncp</remote-alias>
+            <ordinal>45</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_pymnt</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[total_pymnt]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>total_pymnt</remote-alias>
+            <ordinal>46</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>last_pymnt_d</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[last_pymnt_d]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>last_pymnt_d</remote-alias>
+            <ordinal>47</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;DATE&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>last_pymnt_amnt</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[last_pymnt_amnt]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>last_pymnt_amnt</remote-alias>
+            <ordinal>48</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>payment_made_flag</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[payment_made_flag]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>payment_made_flag</remote-alias>
+            <ordinal>49</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>net_return</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[net_return]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>net_return</remote-alias>
+            <ordinal>50</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>roi_pct</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[roi_pct]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>roi_pct</remote-alias>
+            <ordinal>51</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>principal_loss</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[principal_loss]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>principal_loss</remote-alias>
+            <ordinal>52</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>default_principal</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[default_principal]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>default_principal</remote-alias>
+            <ordinal>53</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>dq_flag_count</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[dq_flag_count]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>dq_flag_count</remote-alias>
+            <ordinal>54</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>dq_flags</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[dq_flags]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>dq_flags</remote-alias>
+            <ordinal>55</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>dq_severity</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[dq_severity]</local-name>
+            <parent-name>[Loans_Clean A1:BE10000]</parent-name>
+            <remote-alias>dq_severity</remote-alias>
+            <ordinal>56</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='NET RETURN' datatype='real' name='[Calculation_0901611903774720]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([total_pymnt])-SUM([loan_amnt])' />
+      </column>
+      <column caption='ROI %' datatype='real' name='[Calculation_0901611904008193]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='[Calculation_0901611903774720]/SUM([loan_amnt])' />
+      </column>
+      <column caption='PRINCIPAL LOST' datatype='real' name='[Calculation_0901611904167938]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([principal_loss])' />
+      </column>
+      <column caption='PROFIT FLAG' datatype='boolean' name='[Calculation_0901611904278531]' role='measure' type='nominal'>
+        <calculation class='tableau' formula='[Calculation_0901611903774720]&gt;=0' />
+      </column>
+      <column caption='Loans_Clean A1:BE10000' datatype='table' name='[__tableau_internal_object_id__].[Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59]' role='measure' type='quantitative' />
+      <column caption='Addr State' datatype='string' name='[addr_state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <column caption='Annual Inc' datatype='integer' name='[annual_inc]' role='measure' type='quantitative' />
+      <column caption='Annual Inc Clean' datatype='integer' name='[annual_inc_clean]' role='measure' type='quantitative' />
+      <column caption='Bureau Band' datatype='string' name='[bureau_band]' role='dimension' type='nominal' />
+      <column caption='Bureau Score' datatype='integer' name='[bureau_score]' role='measure' type='quantitative' />
+      <column caption='Default Principal' datatype='integer' name='[default_principal]' role='measure' type='quantitative' />
+      <column caption='Defaulted' datatype='integer' name='[defaulted]' role='measure' type='quantitative' />
+      <column caption='Delinq 2Yrs' datatype='integer' name='[delinq_2yrs]' role='measure' type='quantitative' />
+      <column caption='Dq Flag Count' datatype='integer' name='[dq_flag_count]' role='measure' type='quantitative' />
+      <column caption='Dq Flags' datatype='string' name='[dq_flags]' role='dimension' type='nominal' />
+      <column caption='Dq Severity' datatype='string' name='[dq_severity]' role='dimension' type='nominal' />
+      <column caption='Dti' datatype='real' name='[dti]' role='measure' type='quantitative' />
+      <column caption='Dti Band' datatype='string' name='[dti_band]' role='dimension' type='nominal' />
+      <column caption='Dti Clean' datatype='real' name='[dti_clean]' role='measure' type='quantitative' />
+      <column caption='Emp Length' datatype='string' name='[emp_length]' role='dimension' type='nominal' />
+      <column caption='Emp Length Years' datatype='integer' name='[emp_length_years]' role='measure' type='quantitative' />
+      <column caption='Emp Title' datatype='string' name='[emp_title]' role='dimension' type='nominal' />
+      <column caption='Fico Mid' datatype='real' name='[fico_mid]' role='measure' type='quantitative' />
+      <column caption='Fico Range High' datatype='integer' name='[fico_range_high]' role='measure' type='quantitative' />
+      <column caption='Fico Range Low' datatype='integer' name='[fico_range_low]' role='measure' type='quantitative' />
+      <column caption='Grade' datatype='string' name='[grade]' role='dimension' type='nominal' />
+      <column caption='Home Ownership' datatype='string' name='[home_ownership]' role='dimension' type='nominal' />
+      <column caption='Id' datatype='integer' name='[id]' role='dimension' type='ordinal' />
+      <column caption='Income Band' datatype='string' name='[income_band]' role='dimension' type='nominal' />
+      <column caption='Inq Last 6Mths' datatype='integer' name='[inq_last_6mths]' role='measure' type='quantitative' />
+      <column caption='Installment' datatype='real' name='[installment]' role='measure' type='quantitative' />
+      <column caption='Int Rate' datatype='real' name='[int_rate]' role='measure' type='quantitative' />
+      <column caption='Issue D' datatype='date' name='[issue_d]' role='dimension' type='ordinal' />
+      <column caption='Last Pymnt Amnt' datatype='real' name='[last_pymnt_amnt]' role='measure' type='quantitative' />
+      <column caption='Last Pymnt D' datatype='date' name='[last_pymnt_d]' role='dimension' type='ordinal' />
+      <column caption='Loan Amnt' datatype='integer' name='[loan_amnt]' role='measure' type='quantitative' />
+      <column caption='Loan Size Band' datatype='string' name='[loan_size_band]' role='dimension' type='nominal' />
+      <column caption='Loan Status' datatype='string' name='[loan_status]' role='dimension' type='nominal' />
+      <column caption='Model Risk Grade' datatype='string' name='[model_risk_grade]' role='dimension' type='nominal' />
+      <column caption='Model Score' datatype='integer' name='[model_score]' role='measure' type='quantitative' />
+      <column caption='Monthly Income' datatype='real' name='[monthly_income]' role='measure' type='quantitative' />
+      <column caption='Monthly Income Clean' datatype='real' name='[monthly_income_clean]' role='measure' type='quantitative' />
+      <column caption='Net Return' datatype='real' name='[net_return]' role='measure' type='quantitative' />
+      <column caption='Open Acc' datatype='integer' name='[open_acc]' role='measure' type='quantitative' />
+      <column caption='Out Prncp' datatype='integer' name='[out_prncp]' role='measure' type='quantitative' />
+      <column caption='Payment Made Flag' datatype='integer' name='[payment_made_flag]' role='measure' type='quantitative' />
+      <column caption='Principal Loss' datatype='real' name='[principal_loss]' role='measure' type='quantitative' />
+      <column caption='Purpose' datatype='string' name='[purpose]' role='dimension' type='nominal' />
+      <column caption='Purpose Group' datatype='string' name='[purpose_group]' role='dimension' type='nominal' />
+      <column caption='Revol Bal' datatype='integer' name='[revol_bal]' role='measure' type='quantitative' />
+      <column caption='Revol Band' datatype='string' name='[revol_band]' role='dimension' type='nominal' />
+      <column caption='Revol Util' datatype='real' name='[revol_util]' role='measure' type='quantitative' />
+      <column caption='Revol Util Clean' datatype='real' name='[revol_util_clean]' role='measure' type='quantitative' />
+      <column caption='Roi Pct' datatype='real' name='[roi_pct]' role='measure' type='quantitative' />
+      <column caption='Sub Grade' datatype='string' name='[sub_grade]' role='dimension' type='nominal' />
+      <column caption='Term Label' datatype='string' name='[term_label]' role='dimension' type='nominal' />
+      <column caption='Term Months' datatype='integer' name='[term_months]' role='measure' type='quantitative' />
+      <column caption='Total Acc' datatype='integer' name='[total_acc]' role='measure' type='quantitative' />
+      <column caption='Total Pymnt' datatype='real' name='[total_pymnt]' role='measure' type='quantitative' />
+      <column caption='Verification Status' datatype='string' name='[verification_status]' role='dimension' type='nominal' />
+      <column caption='Vintage Month' datatype='date' name='[vintage_month]' role='dimension' type='ordinal' />
+      <column caption='Vintage Year' datatype='integer' name='[vintage_year]' role='dimension' type='quantitative' />
+      <column-instance column='[Calculation_0901611904278531]' derivation='User' name='[usr:Calculation_0901611904278531:nk]' pivot='key' type='nominal' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[usr:Calculation_0901611904278531:nk]' type='palette'>
+            <map to='#00ff00'>
+              <bucket>true</bucket>
+            </map>
+            <map to='#ff0000'>
+              <bucket>false</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Loans_Clean A1:BE10000' id='Loans!Clean$!A0000000001:BE0000010000_7025A5F0949849D99B6262E9184D8B59'>
+            <properties context=''>
+              <relation connection='excel-direct.1ayg0l31wivh4013c7qic0n0t3fa' name='Loans_Clean A1:BE10000' table='[Loans_Clean$_A0000000001:BE0000010000]' type='table'>
+                <columns gridOrigin='A1:BE10000:no:A1:BE2147483647:1' lost='0' outcome='1' processed='380170'>
+                  <column datatype='integer' name='id' ordinal='0' />
+                  <column datatype='date' name='issue_d' ordinal='1' />
+                  <column datatype='date' name='vintage_month' ordinal='2' />
+                  <column datatype='integer' name='vintage_year' ordinal='3' />
+                  <column datatype='integer' name='loan_amnt' ordinal='4' />
+                  <column datatype='integer' name='term_months' ordinal='5' />
+                  <column datatype='string' name='term_label' ordinal='6' />
+                  <column datatype='real' name='int_rate' ordinal='7' />
+                  <column datatype='real' name='installment' ordinal='8' />
+                  <column datatype='string' name='grade' ordinal='9' />
+                  <column datatype='string' name='sub_grade' ordinal='10' />
+                  <column datatype='integer' name='model_score' ordinal='11' />
+                  <column datatype='string' name='model_risk_grade' ordinal='12' />
+                  <column datatype='string' name='purpose' ordinal='13' />
+                  <column datatype='string' name='purpose_group' ordinal='14' />
+                  <column datatype='string' name='emp_title' ordinal='15' />
+                  <column datatype='string' name='emp_length' ordinal='16' />
+                  <column datatype='integer' name='emp_length_years' ordinal='17' />
+                  <column datatype='string' name='home_ownership' ordinal='18' />
+                  <column datatype='string' name='verification_status' ordinal='19' />
+                  <column datatype='string' name='addr_state' ordinal='20' />
+                  <column datatype='integer' name='annual_inc' ordinal='21' />
+                  <column datatype='integer' name='annual_inc_clean' ordinal='22' />
+                  <column datatype='string' name='income_band' ordinal='23' />
+                  <column datatype='real' name='monthly_income' ordinal='24' />
+                  <column datatype='real' name='monthly_income_clean' ordinal='25' />
+                  <column datatype='real' name='dti' ordinal='26' />
+                  <column datatype='real' name='dti_clean' ordinal='27' />
+                  <column datatype='string' name='dti_band' ordinal='28' />
+                  <column datatype='integer' name='bureau_score' ordinal='29' />
+                  <column datatype='integer' name='fico_range_low' ordinal='30' />
+                  <column datatype='integer' name='fico_range_high' ordinal='31' />
+                  <column datatype='real' name='fico_mid' ordinal='32' />
+                  <column datatype='string' name='bureau_band' ordinal='33' />
+                  <column datatype='integer' name='delinq_2yrs' ordinal='34' />
+                  <column datatype='integer' name='inq_last_6mths' ordinal='35' />
+                  <column datatype='integer' name='open_acc' ordinal='36' />
+                  <column datatype='integer' name='total_acc' ordinal='37' />
+                  <column datatype='integer' name='revol_bal' ordinal='38' />
+                  <column datatype='real' name='revol_util' ordinal='39' />
+                  <column datatype='real' name='revol_util_clean' ordinal='40' />
+                  <column datatype='string' name='revol_band' ordinal='41' />
+                  <column datatype='string' name='loan_size_band' ordinal='42' />
+                  <column datatype='string' name='loan_status' ordinal='43' />
+                  <column datatype='integer' name='defaulted' ordinal='44' />
+                  <column datatype='integer' name='out_prncp' ordinal='45' />
+                  <column datatype='real' name='total_pymnt' ordinal='46' />
+                  <column datatype='date' name='last_pymnt_d' ordinal='47' />
+                  <column datatype='real' name='last_pymnt_amnt' ordinal='48' />
+                  <column datatype='integer' name='payment_made_flag' ordinal='49' />
+                  <column datatype='real' name='net_return' ordinal='50' />
+                  <column datatype='real' name='roi_pct' ordinal='51' />
+                  <column datatype='real' name='principal_loss' ordinal='52' />
+                  <column datatype='integer' name='default_principal' ordinal='53' />
+                  <column datatype='integer' name='dq_flag_count' ordinal='54' />
+                  <column datatype='string' name='dq_flags' ordinal='55' />
+                  <column datatype='string' name='dq_severity' ordinal='56' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <shared-views>
+    <shared-view name='federated.0rhf0zi1hwv6vz14qe8am0p0dms6'>
+      <datasources>
+        <datasource caption='Loans_Clean A1:BE10000 (loans_tableau_master)' name='federated.0rhf0zi1hwv6vz14qe8am0p0dms6' />
+      </datasources>
+      <datasource-dependencies datasource='federated.0rhf0zi1hwv6vz14qe8am0p0dms6'>
+        <column caption='NET RETURN' datatype='real' name='[Calculation_0901611903774720]' role='measure' type='quantitative'>
+          <calculation class='tableau' formula='SUM([total_pymnt])-SUM([loan_amnt])' />
+        </column>
+        <column caption='PRINCIPAL LOST' datatype='real' name='[Calculation_0901611904167938]' role='measure' type='quantitative'>
+          <calculation class='tableau' formula='SUM([principal_loss])' />
+        </column>
+        <column caption='PROFIT FLAG' datatype='boolean' name='[Calculation_0901611904278531]' role='measure' type='nominal'>
+          <calculation class='tableau' formula='[Calculation_0901611903774720]&gt;=0' />
+        </column>
+        <column caption='Addr State' datatype='string' name='[addr_state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+        <column caption='Issue D' datatype='date' name='[issue_d]' role='dimension' type='ordinal' />
+        <column-instance column='[addr_state]' derivation='None' name='[none:addr_state:nk]' pivot='key' type='nominal' />
+        <column caption='Principal Loss' datatype='real' name='[principal_loss]' role='measure' type='quantitative' />
+        <column-instance column='[issue_d]' derivation='Year-Trunc' name='[tyr:issue_d:qk]' pivot='key' type='quantitative' />
+        <column-instance column='[Calculation_0901611903774720]' derivation='User' name='[usr:Calculation_0901611903774720:qk]' pivot='key' type='quantitative' />
+        <column-instance column='[Calculation_0901611904167938]' derivation='User' name='[usr:Calculation_0901611904167938:qk]' pivot='key' type='quantitative' />
+        <column-instance column='[Calculation_0901611904278531]' derivation='User' name='[usr:Calculation_0901611904278531:nk]' pivot='key' type='nominal' />
+      </datasource-dependencies>
+      <filter class='categorical' column='[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[none:addr_state:nk]'>
+        <groupfilter count='8' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+          <groupfilter direction='DESC' expression='[Calculation_0901611904167938]' function='order' user:ui-marker='order'>
+            <groupfilter function='level-members' level='[none:addr_state:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </groupfilter>
+        </groupfilter>
+      </filter>
+      <filter class='quantitative' column='[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[tyr:issue_d:qk]' included-values='in-range'>
+        <min>#2015-01-01 00:00:00#</min>
+        <max>#2018-01-01 00:00:00#</max>
+      </filter>
+      <filter class='quantitative' column='[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611903774720:qk]' included-values='in-range'>
+        <min>-20006702.970000088</min>
+        <max>15581929.800000012</max>
+      </filter>
+      <filter class='quantitative' column='[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611904167938:qk]' included-values='in-range'>
+        <min>18086.879999999997</min>
+        <max>38811991.310000002</max>
+      </filter>
+      <filter class='categorical' column='[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611904278531:nk]'>
+        <groupfilter function='level-members' level='[usr:Calculation_0901611904278531:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+      </filter>
+    </shared-view>
+  </shared-views>
+  <actions>
+    <action caption='Highlight 1 (generated)' name='[Action1_EF225488CEE449C69E73069E3F2B8611]'>
+      <activation auto-clear='true' type='on-select' />
+      <source type='sheet' worksheet='NET RETURN YEAR' />
+      <command command='tsc:brush'>
+        <param name='field-captions' value='AGG(PROFIT FLAG)' />
+        <param name='target' value='NET RETURN YEAR' />
+      </command>
+    </action>
+    <action caption='Highlight 2 (generated)' name='[Action2_99BDEC9705B8424EB48076A44FEB16E1]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 1' type='sheet' />
+      <command command='tsc:brush'>
+        <param name='field-captions' value='AGG(PROFIT FLAG)' />
+        <param name='target' value='Dashboard 1' />
+      </command>
+    </action>
+  </actions>
+  <worksheets>
+    <worksheet name='CUMULATIVE NET RETURN'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Loans_Clean A1:BE10000 (loans_tableau_master)' name='federated.0rhf0zi1hwv6vz14qe8am0p0dms6' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0rhf0zi1hwv6vz14qe8am0p0dms6'>
+            <column caption='NET RETURN' datatype='real' name='[Calculation_0901611903774720]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([total_pymnt])-SUM([loan_amnt])' />
+            </column>
+            <column caption='PRINCIPAL LOST' datatype='real' name='[Calculation_0901611904167938]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([principal_loss])' />
+            </column>
+            <column caption='PROFIT FLAG' datatype='boolean' name='[Calculation_0901611904278531]' role='measure' type='nominal'>
+              <calculation class='tableau' formula='[Calculation_0901611903774720]&gt;=0' />
+            </column>
+            <column caption='Addr State' datatype='string' name='[addr_state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column-instance column='[Calculation_0901611903774720]' derivation='User' name='[cum:usr:Calculation_0901611903774720:qk]' pivot='key' type='quantitative'>
+              <table-calc aggregation='Sum' ordering-type='Rows' type='CumTotal' />
+            </column-instance>
+            <column caption='Issue D' datatype='date' name='[issue_d]' role='dimension' type='ordinal' />
+            <column caption='Loan Amnt' datatype='integer' name='[loan_amnt]' role='measure' type='quantitative' />
+            <column-instance column='[addr_state]' derivation='None' name='[none:addr_state:nk]' pivot='key' type='nominal' />
+            <column caption='Principal Loss' datatype='real' name='[principal_loss]' role='measure' type='quantitative' />
+            <column caption='Total Pymnt' datatype='real' name='[total_pymnt]' role='measure' type='quantitative' />
+            <column-instance column='[issue_d]' derivation='Year-Trunc' name='[tyr:issue_d:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0901611903774720]' derivation='User' name='[usr:Calculation_0901611903774720:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0901611904167938]' derivation='User' name='[usr:Calculation_0901611904167938:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0901611904278531]' derivation='User' name='[usr:Calculation_0901611904278531:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='quantitative' column='[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[cum:usr:Calculation_0901611903774720:qk]' included-values='in-range'>
+            <min>-29593139.00999999</min>
+            <max>-20006702.96999988</max>
+          </filter>
+          <slices>
+            <column>[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[cum:usr:Calculation_0901611903774720:qk]</column>
+            <column>[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[tyr:issue_d:qk]</column>
+            <column>[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611903774720:qk]</column>
+            <column>[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611904278531:nk]</column>
+            <column>[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[none:addr_state:nk]</column>
+            <column>[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611904167938:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='height' field='[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[tyr:issue_d:qk]' value='61' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611903774720:qk]' value='*$#,##,,&quot;M&quot;;-$#,##,,&quot;M&quot;' />
+            <format attr='text-format' field='[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[cum:usr:Calculation_0901611903774720:qk]' value='*$#,##,,&quot;M&quot;;-$#,##,,&quot;M&quot;' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+          </pane>
+        </panes>
+        <rows>[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[cum:usr:Calculation_0901611903774720:qk]</rows>
+        <cols>[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[tyr:issue_d:qk]</cols>
+      </table>
+      <simple-id uuid='{72AD9232-6198-4CB5-86DC-1C7499AF9873}' />
+    </worksheet>
+    <worksheet name='LOSS TOP8 STATES'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Loans_Clean A1:BE10000 (loans_tableau_master)' name='federated.0rhf0zi1hwv6vz14qe8am0p0dms6' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0rhf0zi1hwv6vz14qe8am0p0dms6'>
+            <column caption='NET RETURN' datatype='real' name='[Calculation_0901611903774720]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([total_pymnt])-SUM([loan_amnt])' />
+            </column>
+            <column caption='PRINCIPAL LOST' datatype='real' name='[Calculation_0901611904167938]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([principal_loss])' />
+            </column>
+            <column caption='PROFIT FLAG' datatype='boolean' name='[Calculation_0901611904278531]' role='measure' type='nominal'>
+              <calculation class='tableau' formula='[Calculation_0901611903774720]&gt;=0' />
+            </column>
+            <column caption='Addr State' datatype='string' name='[addr_state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column caption='Issue D' datatype='date' name='[issue_d]' role='dimension' type='ordinal' />
+            <column caption='Loan Amnt' datatype='integer' name='[loan_amnt]' role='measure' type='quantitative' />
+            <column-instance column='[addr_state]' derivation='None' name='[none:addr_state:nk]' pivot='key' type='nominal' />
+            <column caption='Principal Loss' datatype='real' name='[principal_loss]' role='measure' type='quantitative' />
+            <column caption='Total Pymnt' datatype='real' name='[total_pymnt]' role='measure' type='quantitative' />
+            <column-instance column='[issue_d]' derivation='Year-Trunc' name='[tyr:issue_d:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0901611903774720]' derivation='User' name='[usr:Calculation_0901611903774720:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0901611904167938]' derivation='User' name='[usr:Calculation_0901611904167938:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0901611904278531]' derivation='User' name='[usr:Calculation_0901611904278531:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <computed-sort column='[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[none:addr_state:nk]' direction='DESC' using='[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611904167938:qk]' />
+          <slices>
+            <column>[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[none:addr_state:nk]</column>
+            <column>[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611904167938:qk]</column>
+            <column>[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611903774720:qk]</column>
+            <column>[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611904278531:nk]</column>
+            <column>[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[tyr:issue_d:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611904167938:qk]' value='*$#,##,,&quot;M&quot;;-$#,##,,&quot;M&quot;' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611904167938:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-color' value='#e15759' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[none:addr_state:nk]</rows>
+        <cols>[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611904167938:qk]</cols>
+      </table>
+      <simple-id uuid='{1C469882-032C-4D1E-8A6C-3A889BFC5467}' />
+    </worksheet>
+    <worksheet name='NET RETURN GRADE'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Loans_Clean A1:BE10000 (loans_tableau_master)' name='federated.0rhf0zi1hwv6vz14qe8am0p0dms6' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0rhf0zi1hwv6vz14qe8am0p0dms6'>
+            <column caption='NET RETURN' datatype='real' name='[Calculation_0901611903774720]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([total_pymnt])-SUM([loan_amnt])' />
+            </column>
+            <column caption='ROI %' datatype='real' name='[Calculation_0901611904008193]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='[Calculation_0901611903774720]/SUM([loan_amnt])' />
+            </column>
+            <column caption='PRINCIPAL LOST' datatype='real' name='[Calculation_0901611904167938]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([principal_loss])' />
+            </column>
+            <column caption='PROFIT FLAG' datatype='boolean' name='[Calculation_0901611904278531]' role='measure' type='nominal'>
+              <calculation class='tableau' formula='[Calculation_0901611903774720]&gt;=0' />
+            </column>
+            <column caption='Addr State' datatype='string' name='[addr_state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column caption='Grade' datatype='string' name='[grade]' role='dimension' type='nominal' />
+            <column caption='Issue D' datatype='date' name='[issue_d]' role='dimension' type='ordinal' />
+            <column caption='Loan Amnt' datatype='integer' name='[loan_amnt]' role='measure' type='quantitative' />
+            <column-instance column='[addr_state]' derivation='None' name='[none:addr_state:nk]' pivot='key' type='nominal' />
+            <column-instance column='[grade]' derivation='None' name='[none:grade:nk]' pivot='key' type='nominal' />
+            <column-instance column='[term_label]' derivation='None' name='[none:term_label:nk]' pivot='key' type='nominal' />
+            <column caption='Principal Loss' datatype='real' name='[principal_loss]' role='measure' type='quantitative' />
+            <column caption='Term Label' datatype='string' name='[term_label]' role='dimension' type='nominal' />
+            <column caption='Total Pymnt' datatype='real' name='[total_pymnt]' role='measure' type='quantitative' />
+            <column-instance column='[issue_d]' derivation='Year-Trunc' name='[tyr:issue_d:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0901611903774720]' derivation='User' name='[usr:Calculation_0901611903774720:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0901611904008193]' derivation='User' name='[usr:Calculation_0901611904008193:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0901611904167938]' derivation='User' name='[usr:Calculation_0901611904167938:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0901611904278531]' derivation='User' name='[usr:Calculation_0901611904278531:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611903774720:qk]</column>
+            <column>[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611904278531:nk]</column>
+            <column>[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[tyr:issue_d:qk]</column>
+            <column>[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[none:addr_state:nk]</column>
+            <column>[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611904167938:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611904008193:qk]' value='p0.0%' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611904008193:qk]' type='custom-interpolated'>
+              <color-palette custom='true' name='' type='ordered-diverging'>
+                <color>#ff0000</color>
+                <color>#fb1616</color>
+                <color>#f82d2d</color>
+                <color>#f44242</color>
+                <color>#f15757</color>
+                <color>#ed6c6c</color>
+                <color>#ea7f7f</color>
+                <color>#e69292</color>
+                <color>#e3a5a5</color>
+                <color>#dfb7b7</color>
+                <color>#dcc8c8</color>
+                <color>#d9d9d9</color>
+                <color>#c8dcc8</color>
+                <color>#b7dfb7</color>
+                <color>#a5e3a5</color>
+                <color>#92e692</color>
+                <color>#7fea7f</color>
+                <color>#6ced6c</color>
+                <color>#57f157</color>
+                <color>#42f442</color>
+                <color>#2df82d</color>
+                <color>#16fb16</color>
+                <color>#00ff00</color>
+              </color-palette>
+            </encoding>
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Square' />
+            <encodings>
+              <color column='[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611904008193:qk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[none:grade:nk]</rows>
+        <cols>[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[none:term_label:nk]</cols>
+      </table>
+      <simple-id uuid='{0813DEEF-591C-4C1B-9657-07F9D69CEFC5}' />
+    </worksheet>
+    <worksheet name='NET RETURN YEAR'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Loans_Clean A1:BE10000 (loans_tableau_master)' name='federated.0rhf0zi1hwv6vz14qe8am0p0dms6' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0rhf0zi1hwv6vz14qe8am0p0dms6'>
+            <column caption='NET RETURN' datatype='real' name='[Calculation_0901611903774720]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([total_pymnt])-SUM([loan_amnt])' />
+            </column>
+            <column caption='PRINCIPAL LOST' datatype='real' name='[Calculation_0901611904167938]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([principal_loss])' />
+            </column>
+            <column caption='PROFIT FLAG' datatype='boolean' name='[Calculation_0901611904278531]' role='measure' type='nominal'>
+              <calculation class='tableau' formula='[Calculation_0901611903774720]&gt;=0' />
+            </column>
+            <column caption='Addr State' datatype='string' name='[addr_state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column caption='Issue D' datatype='date' name='[issue_d]' role='dimension' type='ordinal' />
+            <column caption='Loan Amnt' datatype='integer' name='[loan_amnt]' role='measure' type='quantitative' />
+            <column-instance column='[addr_state]' derivation='None' name='[none:addr_state:nk]' pivot='key' type='nominal' />
+            <column caption='Principal Loss' datatype='real' name='[principal_loss]' role='measure' type='quantitative' />
+            <column caption='Total Pymnt' datatype='real' name='[total_pymnt]' role='measure' type='quantitative' />
+            <column-instance column='[issue_d]' derivation='Year-Trunc' name='[tyr:issue_d:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0901611903774720]' derivation='User' name='[usr:Calculation_0901611903774720:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0901611904167938]' derivation='User' name='[usr:Calculation_0901611904167938:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0901611904278531]' derivation='User' name='[usr:Calculation_0901611904278531:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611903774720:qk]</column>
+            <column>[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611904278531:nk]</column>
+            <column>[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[tyr:issue_d:qk]</column>
+            <column>[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[none:addr_state:nk]</column>
+            <column>[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611904167938:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611903774720:qk]' value='*$#,##,,&quot;M&quot;;-$#,##,,&quot;M&quot;' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611904278531:nk]' />
+              <text column='[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611903774720:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611903774720:qk]</rows>
+        <cols>[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[tyr:issue_d:qk]</cols>
+      </table>
+      <simple-id uuid='{E90AEFED-57F0-4EBD-8BAE-736BF68F7459}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <style />
+      <size sizing-mode='automatic' />
+      <datasources>
+        <datasource caption='Loans_Clean A1:BE10000 (loans_tableau_master)' name='federated.0rhf0zi1hwv6vz14qe8am0p0dms6' />
+      </datasources>
+      <datasource-dependencies datasource='federated.0rhf0zi1hwv6vz14qe8am0p0dms6'>
+        <column caption='NET RETURN' datatype='real' name='[Calculation_0901611903774720]' role='measure' type='quantitative'>
+          <calculation class='tableau' formula='SUM([total_pymnt])-SUM([loan_amnt])' />
+        </column>
+        <column caption='PRINCIPAL LOST' datatype='real' name='[Calculation_0901611904167938]' role='measure' type='quantitative'>
+          <calculation class='tableau' formula='SUM([principal_loss])' />
+        </column>
+        <column caption='PROFIT FLAG' datatype='boolean' name='[Calculation_0901611904278531]' role='measure' type='nominal'>
+          <calculation class='tableau' formula='[Calculation_0901611903774720]&gt;=0' />
+        </column>
+        <column-instance column='[Calculation_0901611903774720]' derivation='User' name='[cum:usr:Calculation_0901611903774720:qk]' pivot='key' type='quantitative'>
+          <table-calc aggregation='Sum' ordering-type='Rows' type='CumTotal' />
+        </column-instance>
+        <column caption='Issue D' datatype='date' name='[issue_d]' role='dimension' type='ordinal' />
+        <column-instance column='[issue_d]' derivation='Year-Trunc' name='[tyr:issue_d:qk]' pivot='key' type='quantitative' />
+        <column-instance column='[Calculation_0901611903774720]' derivation='User' name='[usr:Calculation_0901611903774720:qk]' pivot='key' type='quantitative' />
+        <column-instance column='[Calculation_0901611904167938]' derivation='User' name='[usr:Calculation_0901611904167938:qk]' pivot='key' type='quantitative' />
+        <column-instance column='[Calculation_0901611904278531]' derivation='User' name='[usr:Calculation_0901611904278531:nk]' pivot='key' type='nominal' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='52527' id='7' param='horz' type-v2='layout-flow' w='99034' x='483' y='940'>
+            <zone h='52527' id='3' param='vert' type-v2='layout-flow' w='47374' x='483' y='940'>
+              <zone h='26381' id='5' name='NET RETURN YEAR' w='47374' x='483' y='940'>
+                <layout-cache minheight='213' minwidth='178' type-h='scalable' type-w='scalable' />
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='26146' id='9' param='horz' type-v2='layout-flow' w='47374' x='483' y='27321'>
+                <zone h='26146' id='10' name='CUMULATIVE NET RETURN' w='47374' x='483' y='27321'>
+                  <layout-cache minheight='211' minwidth='178' type-h='scalable' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+              </zone>
+            </zone>
+            <zone fixed-size='856' h='52527' id='6' is-fixed='true' param='vert' type-v2='layout-flow' w='51660' x='47857' y='940'>
+              <zone fixed-size='69' h='9048' id='8' is-fixed='true' name='NET RETURN YEAR' pane-specification-id='0' param='[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611904278531:nk]' type-v2='color' w='51660' x='47857' y='940'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='22563' id='16' param='horz' type-v2='layout-flow' w='51660' x='47857' y='9988'>
+                <zone h='22563' id='17' name='NET RETURN GRADE' w='13941' x='47857' y='9988'>
+                  <layout-cache fixed-size-h='266' fixed-size-w='223' type-h='fixed' type-w='fixed' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='22563' id='23' param='vert' type-v2='layout-flow' w='37719' x='61798' y='9988'>
+                  <zone fixed-size='49' h='6698' id='24' is-fixed='true' name='CUMULATIVE NET RETURN' param='[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[cum:usr:Calculation_0901611903774720:qk]' type-v2='filter' values='database' w='37719' x='61798' y='9988'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone h='5288' id='25' name='CUMULATIVE NET RETURN' param='[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[tyr:issue_d:qk]' type-v2='filter' values='database' w='37719' x='61798' y='16686'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone h='5288' id='26' name='LOSS TOP8 STATES' param='[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611904167938:qk]' type-v2='filter' values='database' w='37719' x='61798' y='21974'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone h='5289' id='27' name='NET RETURN YEAR' param='[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611903774720:qk]' type-v2='filter' values='database' w='37719' x='61798' y='27262'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                </zone>
+              </zone>
+              <zone h='12338' id='28' name='NET RETURN YEAR' param='[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611904278531:nk]' type-v2='filter' values='database' w='51660' x='47857' y='32551'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='8578' id='18' name='NET RETURN GRADE' pane-specification-id='0' param='[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611904008193:qk]' type-v2='color' w='51660' x='47857' y='44889'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone h='45593' id='14' param='vert' type-v2='layout-flow' w='99034' x='483' y='53467'>
+            <zone h='35370' id='15' name='LOSS TOP8 STATES' w='99034' x='483' y='53467'>
+              <layout-cache fixed-size-h='293' type-h='fixed' type-w='fixed' />
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+              </zone-style>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1350' minheight='1350' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='32' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98120' id='31' param='vert' type-v2='layout-flow' w='99034' x='483' y='940'>
+                <zone h='5289' id='27' name='NET RETURN YEAR' param='[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611903774720:qk]' type-v2='filter' values='database' w='37719' x='61798' y='27262'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='12338' id='28' mode='checkdropdown' name='NET RETURN YEAR' param='[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611904278531:nk]' type-v2='filter' values='database' w='51660' x='47857' y='32551'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='203' h='26381' id='5' is-fixed='true' name='NET RETURN YEAR' w='47374' x='483' y='940'>
+                  <layout-cache minheight='213' minwidth='178' type-h='scalable' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='69' h='9048' id='8' name='NET RETURN YEAR' pane-specification-id='0' param='[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611904278531:nk]' type-v2='color' w='51660' x='47857' y='940'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='172' h='22563' id='17' is-fixed='true' name='NET RETURN GRADE' w='13941' x='47857' y='9988'>
+                  <layout-cache fixed-size-h='266' fixed-size-w='223' type-h='fixed' type-w='fixed' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='8578' id='18' name='NET RETURN GRADE' pane-specification-id='0' param='[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611904008193:qk]' type-v2='color' w='51660' x='47857' y='44889'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='49' h='6698' id='24' name='CUMULATIVE NET RETURN' param='[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[cum:usr:Calculation_0901611903774720:qk]' type-v2='filter' values='database' w='37719' x='61798' y='9988'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='5288' id='25' name='CUMULATIVE NET RETURN' param='[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[tyr:issue_d:qk]' type-v2='filter' values='database' w='37719' x='61798' y='16686'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='201' h='26146' id='10' is-fixed='true' name='CUMULATIVE NET RETURN' w='47374' x='483' y='27321'>
+                  <layout-cache minheight='211' minwidth='178' type-h='scalable' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='5288' id='26' name='LOSS TOP8 STATES' param='[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611904167938:qk]' type-v2='filter' values='database' w='37719' x='61798' y='21974'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='275' h='35370' id='15' is-fixed='true' name='LOSS TOP8 STATES' w='99034' x='483' y='53467'>
+                  <layout-cache fixed-size-h='293' type-h='fixed' type-w='fixed' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{4AD9D076-27DA-4ECC-B0C9-0F6C9D6FFBC6}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.25' source-height='37'>
+    <window class='worksheet' name='NET RETURN YEAR'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611904278531:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[yr:issue_d:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{91B94038-C314-4668-BFDB-60888B01974C}' />
+    </window>
+    <window class='worksheet' name='CUMULATIVE NET RETURN'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[yr:issue_d:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{C1AC5A26-FDF9-406B-ACE2-DA3C080050C5}' />
+    </window>
+    <window class='worksheet' name='NET RETURN GRADE'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611904008193:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[none:grade:nk]</field>
+            <field>[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[none:term_label:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{752D6738-3E67-4B80-814F-140F5F1B2869}' />
+    </window>
+    <window class='worksheet' name='LOSS TOP8 STATES'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[none:addr_state:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{EB9C1D71-39B4-47DC-B18B-55624F998338}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='CUMULATIVE NET RETURN'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='LOSS TOP8 STATES' />
+        <viewpoint name='NET RETURN GRADE' />
+        <viewpoint name='NET RETURN YEAR'>
+          <zoom type='entire-view' />
+          <highlight field='[federated.0rhf0zi1hwv6vz14qe8am0p0dms6].[usr:Calculation_0901611904278531:nk]'>
+            <bucket-selection />
+          </highlight>
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{4B63D402-2F17-4A27-9F19-56710CD79FB0}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='CUMULATIVE NET RETURN' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAABJ0AAASdAHeZh94
+      AAAN5UlEQVR4nO3dW29bV3rG8f/mQRQliiJ1ImUdEzsHNw4GRafppC6mc9EWGbRIgV71A7RX
+      /Ur9Ap1BUWCQtmnaonFzsB3HseXY1sGyDpZEShQl8Xzee/dCTSZNNpOakhjS6/kBvgjAxbyJ
+      94O991ov17Jc13URMZTvxy5A5McUuIgvdV0Xx3FotVo4joPjOABYloXP58O27a8/6/f7cRyH
+      r25EPt9pJn+sMd/8TKdjvvrvP8sYy7K+rt9rzLe/t5Mxpv59fPP/05kC4LoOmcwhk1OT1Kp1
+      hobCVKsVQoND+P3+rwsQ6VVnegTa2VzH8rlsbO9w+5PPaLouD+58QqlxXuWJXKwzBaDhWExO
+      JKBV5lIyzsbqKuFY4rxqE7lwZwrA2EiYlZVlhkYTROIJqtUqM4kx/NZ5lSdysawzTYO6Li6A
+      ZeF1zdu2rXcA6WlnmwVqc+GL9AutA4jRFAAxmgIgRlMAxGhnCkClcMLHn97BoclHN27iAHdv
+      3dBCmPSNDmeBXA4PDoiNTzEZHwFcxoYD7O3tQWAIx3WxbQfbtlGzqfSyjqdBxyYmqZZypNNp
+      YokJwvEEzzaesrhwCbDUCyR94UwLYa7jYDvO1x12rutiWRZgYVlaCJPed6aFMMvnI+D77WvE
+      6cUv0j80CyRGUwDEaAqAGE0BEKMpAGI0BUCMpgCI0c4UgFLuiNXVVVIHGZaWHgGw+ug+1ea5
+      1CZy4TruBapWq4SjceKVEjW7iV3Kc5jLky+UaTouA+oFkj7Q8Upwo17n5HCfZmCE2WSUZqXJ
+      04cPmJ5JoF4g6Rdn6gUq5LIcnRQZHZsgPDBAs1lnMBTEFwwT8KkXSHrf2XaF+AEKgPQ6zQKJ
+      0RQAMZoCIEZTAMRoCoAYTQEQoykAYrQz9wI9WVvlpFhie2sHgNTOFg37BwaK9Igz/Sh+ODpK
+      pFQinzsmvbnF2PQUO1ubRKYWCFi/PZdJpFd1uBLssp9OEx+foJg74rhYwm9b5E+OGBkbJTH/
+      GpHgaQB8Pj1lSe86UytELntANlcgPpHAj0W5lCM2OkIgHCMUUCuE9D71AonR9HwiRlMAxGgK
+      gBhNARCjKQBiNAVAjKYAiNHOHIBS/phqs0UuVwCgmM9hqwNC+sSZAuDaDZaXljgpl7l/5y51
+      x+HR/TuUtTGW9Ikz9QLlshnq9TqhxCz+Yp5Gq4Ub8DF/+Q2GA6cbY6kXSHrZmVohHMehcpKh
+      HorQKtU4Pj4gmRgnFE0yFFQrhPQ+9QKJ0fR8IkZTAMRoCoAYTQEQoykAYjQFQIymAIjRPLdF
+      yR/ts7mzD67LeHKWuelJz8GtWpl09oT42Dj1apXx8TFyx1kisQkCipb0Ac/LNBAM4TZKfPzR
+      f7N3mGs7+GA3xcjEFEODPh5+8YCa7bDy5T0q6gWSPuF5B9hZu8ev37vJH739e4wOD3p84rQX
+      KJpIcJx+xr7tMjOb5MmDJaJTlwAXW4fkSR/wDMD0/GVefXmH6ekkRyc5YO5bn7BITl8if5Sh
+      3mgRG5/C54BzckhiMk7Qp0PypD949gLd+rd/YfH6z/jV3/+av/27vyEc7OwiVi+Q9DrPd4C5
+      K4t8+N4HTCVHeby21eWSRLrH8xHI5/czODiI69gEgwPdrkmkazwfgRzHOf3TLPHeB7f4q798
+      p6Mv1yOQ9DrPO8D+9hp3Hqxi+fxc//kvulySSPd4T4OuP+N33nqLCDAY1IqWvLg8A9BqNthP
+      pxkGJq0go5GhLpcl0h2eAZiaXWByMUm5GaB2kgcmulyWSHd4BiCzu0O+niFVCWMVa1y+sug5
+      2HVdivkcg5Eorm0TCg3QaNQJBEP4rIssW+R8eD7gv/a7b5AvwChNFl9ZbDv4cG+b41KVVqvG
+      px/dwnZd7t3+iFLjosoVOV+ed4DiYYrUwT7Nms3w5LfbIABcDtJpUplDYvFx0gcNpiejbK4/
+      JTQygXqBpF94T4OmswzHRlhdWiU84H2Q5FRymqDP4bBQYyDkZzieIHOwy/xsAp+lXiDpD54L
+      YY16jUq1BkBoMEx4MNRmuIvjuFiWD8vjmV8LYdLrPN8Blj+/RyAWIxaLfc/FD2Dh83lf/CL9
+      wPMO8PE//xP7VoghYOHVa7xxZb6jL9cdQHqdZwAOU2miySn8Lji2w8BAsKMvVwCk13m+4T5Z
+      +pI5e5rd8hDFzR3+7Je/6HJZIt3hGYBoPMR//PtNqrafl195s9s1iXSNZwDGEglGU0cMN+uM
+      RCPdrkmkazxngaYXrjAzFScSjfPS/Ey3axLpGs8APL5zg7vL29SqFTLZ427XJNI13gthjdNm
+      noGB7/85ZDF3zNFRhroV5ih9wNvX32Lpzidc+cl1IgOaBZLe5/kO8Ml//iuPn+3z5tWrXFp8
+      hSvz09/6hEs2k2F0fBLrKMvszBSNo31S+we03CCOq14g6Q+eAfjFO+8S+fS/SB8XeHkw7Dkw
+      NjaOjxaVlo/hkJ/h+DTba6ssLF4C1Ask/aHNGWEuv/nHf+DlV19lY6/Eu+/83HOw6zrYDgT8
+      FrZ9+kN6v98Hlh+fpUcg6X1tD8mrVQrs7GWYXVhs2xH6QxQA6XVtf/FeLhZpNOrk8oVu1iPS
+      VW0DcPPWTXx+Pz5Lu0LIi6vt1d2sVUilUuRL5W7WI9JVbQMQH42Sy+Wo1PQDX3lxtQ3AxMQk
+      lmtTqdS6WY9IV7Wd3pmcnsUKhXnyLA1c7WJJIt3jeQdo1Co0bNjd2eOnf/DTbtck0jWeAbhz
+      40Nst8RxzeLeZ3fbDk4922BlZZnNnR0+unETB7h764b2BZK+4fkI9Orrl3n/4yX+/C/+hPWn
+      aY9PuBweZHAch2qtyuBIjLHhAHt7KQgMqRdI+kbbleDvd3qBb66vEAgNUW02CPnCpFNbLC5c
+      YiRxhWhIK8HS+9oG4P3f/IpSpc5OJscv3/1rXl/87lnBruvSbDYJBoNf/7NlWYCFpV4g6QNt
+      Z4EGQyFarp9r16Yp5svAdwNgWdb/+c2ApQ2CpM+0XQdIJBLUW5CYucLv/2SxiyWJdE/bO8Cz
+      dJY/vH6d4Ui0m/WIdFWbdYA601NxPrt9m+1Upts1iXSNZwCODzP4BgYJhUIE9BIrLzDPACTn
+      5theX6VSqdBotrpdk0jXtH0JDvj8OC5oGUteZG0DMDs7p3O+5IXXNgC7mWN+9vbbvDSbaDv4
+      OJNm+fFDsvkiS0uPAFh7dJ9q8/wLFbkIbadBF2YSPFhaYuGVNzzOCXapVqscneSYSiRJ7Wxi
+      l0oc5vLkCmWSjsuAeoGkD7QNgN8fIOCzebK+zdXL3z0or1GrM7/4Eof7uwwMjTA0GOXpwwdM
+      zyTQvkDSL9oGoF6tkC9WiCW/vSscgMVoPE6lmMP2DXFlLkmj3mRyMs7g4AC+zs7TEOk672NS
+      s7s83tjj2pvXKNbbvwkPjcRYGIkBEA6HCIe/7zwxkd7j+RL88PMl3v7TP+aD929w7fXL3a5J
+      pGs8A7D4+hU+//BTFhaTrG/tdbsmka7p8Acx/z/6PYD0Om37JkZTAMRoCoAYTQEQo3UUgFw2
+      TfowT7Na4NGjx5Rqdba3dwBI7WzRsM+1RpEL09HJF36/y0m2RDlX5urVV3i6sUF254Cx5BQ7
+      W5tEphYIWC6O45x3vSLn6rkCUK+WyJWbJEYjWNki4OJyuh3K1Mwlnty/z9g3Wicsy9JOEdLT
+      OloH2N1c47hs8/J8kt3UITML89j1JqVijnhshEA4RiigdQDpfVoIE6NpFkiMpgCI0RQAMZoC
+      IEZTAMRoCoAYTQEQo3UUALtZp1iu4bou+XweF4d8rgBAMZ/DVgeE9ImOApBJbbC1m6VayvPw
+      8RouLe7duUvdcXh0/w5lbYwlfaKjXqDpSzPktooMjcSYiI0AMDOTYP3hQyKT03x1hpg2xpJe
+      91wBCIUjJMKwu7FMId/gKDtArpAnky0QHZvi+PiA5NQ4AZ82xpL+oF4gMZpmgcRoCoAYTQEQ
+      oykAYjQFQIymAIjRFAAxWkcBcF2H1v+u8lYqFRzXpdU6PU611WqhxV/pFx0FILW5zPJ6mlL+
+      mKOjLOsbT/n4xk0c4ItbNyg1zrlKkQvyXK0QjWqJXKXFzNwcha0ikZER9vbSJObncYoFtjY2
+      CA6P4aoXSPrEcwUgODjMxCDsbjzi4KAK1QytQBjbbhGOJTjY32FhLomlQ/KkT6gXSIymWSAx
+      mgIgRlMAxGgKgBhNARCjKQBiNAVAjKYAiNE6CsDuxmNWN/cp5o5YW1vhWSrN7dt3cYEvv7hF
+      Wb1A0ieeqxWiWa9SqrWYnZtleatIJDpGc2uTUDROmCb7h4fUmmC76gWS/vBcAfAHggyFA+Rz
+      aQqFEoXCEMm5eTLZIyLjl9hcWWZufhrUCyR9oqNeoEL+hJYN4cEQlWqV6GgMXBfbbhEM+LH8
+      QXyWeoGk96kZToymWSAxmgIgRlMAxGgKgBhNARCjKQBiNAVAjNZRAA5TWzxLH4Pr8uzJMsfl
+      KisrTwDYXF+h1jrXGkUuzHO1Qny1ZjYSjZBNV6mX4SRfJDDZoJjZJzc/Q+Ygw/jcawQt9QJJ
+      73u+jbFqZfKVJlPRAaDOweExQcshXygyNj3L2r0vmJxOol4g6RcdtULsbj2hUHO5fPkyVquG
+      7Q9iN1rUqmUiw2H8oQhBv1ohpPepF0iM9lyPQJ2wbfui/xUiHbvQO4BIr9M6gBhNARCjKQBi
+      NAVAjKYAiNEUADGaAiBGUwDEaAqAGE0BEKMpAGKsarmoAIi5WuWsmuHEZK7uAGIyi/8BIuej
+      hck3tyAAAAAASUVORK5CYII=
+    </thumbnail>
+    <thumbnail height='192' name='Dashboard 1' width='192'>
+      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
+      AMm25r8CYemAXlBXY2wAAAAASUVORK5CYII=
+    </thumbnail>
+    <thumbnail height='192' name='LOSS TOP8 STATES' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAABJ0AAASdAHeZh94
+      AAAUWElEQVR4nO3d23Mb53nH8e8uzgBBgOezKFLiwSIpyZZky5btOnGStk5mctVO+of0ptOb
+      Ti86vel0pm060zbXTVunTZMmThw7tiNLtiyJoiSKEikexPMBJEGQAAEs9tALkiIFUZKJUAK5
+      +3yuLHIBvwvih/d9F8/7rmJZloUQDqUWuwFCFJMEQDiaBEA4mgRAOJoEQDiaBEA4mgRAOJoE
+      QDiaBEA4mgRAOJoEQDiaBEA4mgRAOJoEQDiaBEA4mgRAOJoEQDiaBEA4mgRAOJoEQDiaBCCP
+      aZrYcZ8Ay7IwTbPYzXhuDMMo6HESgDy6rtsyAKZpomlasZvx3GQymYIeJwEQjqbIvkCP0jSN
+      5b/5W/TZ2WI3ZZ9ZYAGKUuyGPBeWZaEUcG7u59CWIrJIr8wxOR0jbbqJVjbQWBfBtflbPbvC
+      xOg8gdomasqCT+z+jLU1zJWVF9VosU8K+SS30RDIIjXVx68/vsLEYoLE6hITA6PEdxyRnO/n
+      ww8ucnPwAZnC5kzCZmzTA1jrU3x2cZz6869zsqkKr2qSTWYffvqDxeLoMLU9XWSTyyTTOsES
+      25y+KJBNegCThfv3WK9r4WRTNX63iqq6CZSG8G4dok0yMFrB2TfbKFtfY3YlWcwGiwPCJgHQ
+      SSVdVJSV4FJ3nwitjw+w0tRFXaCMthqD+zMyxhe2CYCFZZmY5pMmQuuM3Fml5UQNLlxUH28k
+      dX+KtRfcSnHw2GQQ7KEkDCvxVQzTgrxewIxP0j81wcjdf+CyqoClk056uRN7nfNVric8p3AC
+      mwRApbKpGePOLYbmWulpjKACZiZDzu8hPj5N6JXv8uevduJzb4Rj9c5P+enNKc58qxlPcRsv
+      isgmAQBXWTPvnFni80u/Ytjrx6NamFYVF77bxcSiTm1TGW7Xds8QPNpD6fVbLGSaafAXseGi
+      qGwTABQv1e1neLesiaXVFDnLRSBURtQVovPV13D7Qo+MjFzBZr75XhSvfPw7mpRC5NE0jcS/
+      /ggzFit2U/aVhYVlWqiqTa575DFMA5e69/mcBCCPpmm43W7bvVEMwyCXy+H323O8l0qlCIVC
+      e36cvf7KQuyRBEA4mn0mwfsofeMGpNPFbsa+Mk0Lw9AxPPac9WezGvi8zz4wjwRgFyv//h8Y
+      U1PFbobYo0Kqu2wTgOTcMDfvDLKSYXNJo4KiKASjDbQ0Blha99PT3oR387sAU1/hbu8oFV2n
+      qA3Jt8FOZZs5QLDyCC+ff5u3L5yjyqfjih7jjbff5tWXO2isKyPTd5mLo0uYAMY6w5/+gn6j
+      hgp58zuabQKgur0EQ2HCJSH8Ph9ef4CScAmhoB+3t4pXv3OSpeufMxrPsHj/KteWj/Dtcw1S
+      BuFwthkCPYunooM3Ose59PP/Qwt5OHn+Hcodc/biSWzTAzybi5pjLxPRpjAiLRyrDxe7QeIA
+      cFAALOIzgyyZfozYJNPLhe0jI+zFMQEwUxN8dX2RE9/9U/6wzcPVKwOkit0oUXQOCICFZSQZ
+      +Owy6ok36a4vp+Hka3Toffy2P44ppVCOZr8AKC5KouWUhf1sVT+nZ0d4EO7ina4qPAoo3giv
+      /NF3CNy/xvS6BMDJpBo0j6ZpxP7iL+WbYIeQAOTRNA19aAgy2WI3ZV9ZlomuG3hsWwuUxefz
+      7flxEoA8sh7gcJL1AEIUQAIgHE2GQHk0TWPlH3+IsTBf7KbsL2tzC/En7Jx32JmmWdCw1RbV
+      MKaeZTWxhjsUIeTzbG6Bb7C+sooSjuLWkqR0N6UlftTNPeQtyyCVWMMTjuLLKwjNzczIVaBD
+      qJANv20xBMrEF/jq1+/z0e1JcuZWh5Zm6NPfMpIEfXWSS5/2Estuv0T68hAXvxpmXbZJdzRb
+      BMDQddxBlaU795hM5bZ+SnJpkZShEKg4QqMywpXhrQ1x1xm8eBVXSweRva+iEzZiiwCAgjfa
+      ylsnFS59OUI2/2aI7hDd33gN7YuLDCdzpEb76PV2886xsF1eAFEgG/39FSIvvUH7yk1uzK3n
+      7RKt4Ap18NrLJr2fXOLz/lVOnz6G10ZnLwpjr7eAEqH9TBNzvX0s73JH0Oq2c4Tn+pkL1nK0
+      UtYDCLsFAIg0nKDOt8jg2CL5IyFvsJya1ibqIlH8HtuduiiA7d4FLn+EjuNHSEwMsZR69BKP
+      oii4PF7cimrXu4WKPbJdAEAl2tBMpbXK2OJqsRsjDjhbfBEWKKvmRE8Joa1CR2+U7rNvUdr0
+      CtUlOw5UfbR0naHBFUY2QxFgkwC4/UHK/cEdP1EIlNfTUZ53oOqmtKL62c9XVYli6PvaxqKz
+      fSmEhVrAuUktUB4phz6cpBxaiAJIAISj2WIOsN+yw8Mo2V2+STvETMtE13Xw2LP4KZfNkPHt
+      fXgnAdjF8r/8m5RDH0KFXPS2XwDMHLGJuwwML7BVF0qomlNdHUQ9GeZm1qg81kigmG0UB4YN
+      A6AxF4uhlB7ldGt042cuH6VBD1pihtE7UwQkAGKT/QIAmIqLYEmUysrKR36ew8Iy8yuEhJPJ
+      VSDhaLbsATBzrCcTxOMbBQ+K20soGHzGg4QT2TMA2TXGH9wiE9/4ZtBb1sjJE+3sfd8wYXf2
+      DECgnJfOdnP2pUfnACm5JYDII3MA4Wj26wEUFb8/iMv7eMGz4oL4zDV+/M8DuAB3aQ3n3/lj
+      ehrkoqhTSTVoHtke3VkkAHk0TUO73gvr68Vuyr4yTRPDsPH26FoWn1e2R/+9yXqAw0nWAwhR
+      APtNgvdB8qOPsdbWit2MfWWaJqZpknXb80+e0zR0795Lve35avye1j78jUyCHcJWQ6CF2x/z
+      019+zmx6q+DNYi02Rl/vHRK5R4+dvvZz+mx2CwCxd7YKQHJ2lnhylGu9E2Q2M6All5mdmieb
+      tw16YnqAGXuNckQBbBUAcNPUdY7A0m1GF9PI5S3xLDYLAHhLa2mtDzM78oC0IREQT2e7ACiq
+      l+bjR8kuPWBiIVXs5ogDznYBAHBFGzjT4ObGwDg2299N7DNbBgA8VJ94mbrFPgbiuw2DTCzT
+      g0cuAjueTQMAiq+C199s5fYn10iYAAbJ5UWWl5dZGL1G72IbJxqL3UpRbLb6DAw3tFIT3Dol
+      BW/tGd7pmWa2tA6/K8PYjS+YNryk1zTa332DBludvSiEo4rhLCOHpluoLhdul2vXm2RIObSz
+      OCoAX4emabC0hGLY6wbCpmmSy+Xw+ey5MjqdThMI7H1hkwwCduGuqbFlObSVy+GxaTm0lkrh
+      kXJoIfZGAiAcTeYAeTRNY/Gv/hpjerrYTREvgK3nAJZlklyexwhUEQ26MXJp1hJZQpVRnrYy
+      1spmsTKyiZAT2HsIZJpM9F/k7nwWgGxqkcG+IZJFbpY4OOwdACwy66uktY3FAZaRI51MY68L
+      nOL3YfMACPF0EgDhaBIA4WgSAOFoEgDhaLb+HuBxOrHxXj54P0YAcIfK6T57geNV9iwQE89m
+      62+CLcsim0pgeEoJ+VRMI8vq8gqatVEHrbg8hMIRgt7tjlDKoZ3F1j2Aoij4S6IP/626fESr
+      ap75OF9nB2ZlxfNs2gtnWRaWZdmuynWLYRi4XI/fE+JZbN0DFEJ2hz6cZHdoIQogARCOZus5
+      QKHWr1zBStnrDjGWZWEYOjm3Pe8Qo2kapmyPvj8SP/kfuQp0CBWyD6BtArA2fY/rd4ZIai5Q
+      PUTrjnKi/ShlIS9bmz+sxwf54CdXqb3wTV7trMezy64QwllsMwdYX4yhRZu58PYf8Nb5HsLx
+      G7z/v1dYM7ePSYwPkPCEic9PksyaT34y4Ri2CQAouH1+QiUlRMrrOPWN9+jWRhh52C+mmBhK
+      0vNWF0oyRUJuGy+wVQDyKCoule17BKwMM6i30tlcR6M7yURcdo4WtgqAwXo8xvTUFFOT49y9
+      /Al3Il28VLLxu+nbd4n0dFHiCtLeXsrw0JzsHC3sMwmGHPP3+1meGsft9lLW2Mn3v91JQAG0
+      GP33EiSbrnMx7gEtRvzWFJPf7KHFnl+Miq/JRgHw0/Lqt3izpwNvXr+2PjdBvKyOppIAbhVw
+      N3DqSB+3xpK0bHQRwqFsFIAnsNJMjSeoOt7N6ydb8Kgb1z6zrRb/+ek91jrPEpbLoY5lmzmA
+      N1xGRWkJj72XcxqZkgpa66pxq9u/9VT20F21yqpcDHI0qQbNI+sBnEUCkEfTNIwHD1A0rdhN
+      2VemaaHrOl6vPWuBMpksfv/eV/ZJAPLIeoDDSdYDCFEACYBwNBkC5dE0jfjf/T3G3Fyxm7LP
+      LCxrY520HZmWiars/fPcFt8DWIZGYnGO+aVVDNVPWXUd1WUhXApg6iTXM3i8AXze7UXTmcQ8
+      mr+G0l3mTfriog0DYH+F1Pce+iGQZZnMD17hd5f7GJucZmriPl998QWDUysYFqAnGRoaZG4p
+      /cjjZnp/wc354rRZHByHvgcwc7P0fjlBw7e/R09DKW4zy2T/F1wbuENNxXkqXAap9RQluUc3
+      Rc+sxliz15VOUYBD3wPkHtxgsv48pxsjeFUF1e3jSGcHodUEMwm5FYZ4ukPfAyRi85TVfWNj
+      vA+AguIvoUq1SOk5QIH1ZQZv97I8s30f2dmZFL6uYrRYHCSHPgAK7LIjmAu3x4W+1b8pKm6P
+      F++OXQPcLnteDRF7c+gDECwpJTY3j9nVzFatm6WniOtQrroBAwJRjh3ppv1I5OHj/JO/4UFR
+      WiwOkkM/BwgcO0l0+CpD8TSmBZZpkBgfZ8EXoDoULHbzxAF36HsANXiMM6fu0fvRh8w21OLX
+      V5hdzHCk6xzlJV7IFbuF4iA79AFQFBetr3yLkroZVjULxYxS115JbVXZxsowTyk93Sfx+h8t
+      lGq+8GfU7L12StiMbUohHjkNRXl8YczXpGkaK//0Q4z5hX1p18GxsT26UkC5wGFgmmZBFby2
+      CcB+kXLow6nQcuhDPwR6HjRNs13RmGVZmKZJNpstdlOem0LOTQKwC4/HY8sA6LqOx2PPFWGm
+      aRZ0bhKAXSiKYrshkGmatjyvLYWemz1fDSG+JgmAcDS5CpRn6+Ww4xwA7HdeWzYu8e793CQA
+      wtFkCCQcTQIgHE0CIBxNvgd4IovMyjR3bvYznXTR3PkynS2V+FTIpVeZHBuFymMcrQo/XIeA
+      ZbI2P8rwskrr0SYiwRf7pZOeSTB29zbjC2uY/kq6T5+iLrJxk8CF4T6W1Gqaj9QT3PlXX1/g
+      1v0Fog2tHKk8+OXjVmaZgVv9pMq7efV4OQBrM/cYW/HSfLyVyM47pWbi3B+ZxChrobM+vOvz
+      SQ/wBPraPFcufcmSt5a2o1VM3fwdN0cXMYDsyhJjNz/jwxtj5PTtzThMQ+dB34d8dnOMpZUX
+      ve10jM/+62cMrQVpOtZGU9Tg+se/YiS+sRnA5PVP+aK/n/HFR3fHiA9e5PLdIe6Orbzg9hbA
+      0pi+d4+7fZe5Or7d3lj/VfruXufmxNojh69N3qbv3g2+6o898SmlB9iNZbIwc5+U0sKFc6co
+      dVlUe9JcGh9mtaECt2nhra4lMjHBRKaTNs/Gx46RneDBTBn1R72Y5ou+uObl5fd+QLTMjaIA
+      eiO5+M8ZmVrmeFkVuD1EAj6WZufQalrwKoAe40a/yks9IZIp41n/g6JLxcYZXEjReqyZ+I4r
+      nno2R/RIG+mR+6y2vEKpCzBWGR5N03QkysDck2+GJT3AbiyT9FoCd209YbeCoqiUVVZi6DrZ
+      7OZeKu5qTrVm6B/b/tRJjt5BaztNdVE+ViKUV3hQVQVFUcglZ5ldgsryzQpJxU9DTSmJtSXS
+      2Y03e2ZunIXaVlr9+WuqDyArzfCt23jrT3Ok/PGhZWlZI0H3ArHExgqoXGKJmDdIU1nksWN3
+      kgDsxrJA13EFQw9fINXnxwUo5vaQp/JEB7mBYVYBWOP+gEbHicqC1yLsD4PExA1++aur+Nte
+      o7Nma1yvUFJbgy+RZDmdBbLMTKzR0FiBSz34X44lRy4zaBznVEfVrsMWb0mYsM9PYjGOgUF8
+      aQW/t5Rw+OlbpksAdvNwUms9vM3q9n/tOCzcQVtwgHuzBmZsmKFQG50lxXszmbkUo9c+4mef
+      T9H25ru83t1EaOe7xVdNR8UKd6dSWOtxJnNu6suiB/xNYKGvDPHB5SSnz7bi0dNkNB0jlyWT
+      zbE10lTcJTRWeJhfWiCTzrK0soS3vIGSZ/TGMgfYlQIuD5nlZXQrgkexyK2ukjF1LPeO4YLi
+      5UjnUS4N3WfEPUdD+7kivqAGE30fc3U6yrvfe5e6UvcuPZGbps5WPvtkhLlIGEX1EY2WkFst
+      QnO/NoPY5AxW0GTs2iXGgMzMFLG0wvVKla6ejs3jVCobG8gNT7C0GiEey1LXWYmq3X/qs0sA
+      dqOoRCtrMW6PEks1UhcwmZqaJRCsIhTwwI6LDcGqY5QPfMaXtPD2S0FgvTht1qa5cXOd03/y
+      HvWlT/mzlh+nW/lvvhxrpKq0nYgfFl9cKwvgovqlC3y/zXjYBydurTC3cpqzPa14PPBw8Wq4
+      jhPB2wwM3yHnbedMGFh6+rNLAHajKETrj3P0wW/44CfvUxEyiGcivPGddkJuhZ33mPcFI/jV
+      NOumj0jQT9ECsDBC79gY0z/+EZ9u/SxUybk33+WVo9EdBwZp6QjzyW9naf/Bm4fgDaDgcntw
+      ubcnvhmPC9XtwffY7Z58NHeU8eGPb3LyB+/ydW6YJMVwT2JZWJho6TSaoeALBPC4Nq6wWNb2
+      AnNlc7G5xcbvFCzMzcrEF1p5aZkYj116VVBUBVVRsEwTFBVF2dhRe+NeATv+zcZxh8FG+xXU
+      zcn7xrltvt6WhWlaKOrGuWFZmBYPj80nARCOdrAvAAjxnEkAhKNJAISjSQCEo0kAhKNJAISj
+      SQCEo0kAhKNJAISjSQCEo0kAhKNJAISjSQCEo0kAhKNJAISjSQCEo0kAhKNJAISjSQCEo0kA
+      hKNJAISjSQCEo0kAhKNJAISjSQCEo0kAhKP9P3K/5IHKFjVrAAAAAElFTkSuQmCC
+    </thumbnail>
+    <thumbnail height='192' name='NET RETURN GRADE' width='192'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>
